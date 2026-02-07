@@ -1,0 +1,342 @@
+/* pyPathfinder TUI Styles - Dark hacker aesthetic */
+
+/* Global theme variables */
+$primary: #00ff88;
+$secondary: #00d4ff;
+$accent: #ff6b6b;
+$warning: #ffaa00;
+$background: #0a0e14;
+$surface: #1a1f29;
+$surface-light: #252b38;
+$text: #e6e6e6;
+$text-dim: #6b7280;
+
+/* Base screen styling */
+Screen {
+    background: $background;
+}
+
+/* Header styling */
+#header {
+    dock: top;
+    height: 3;
+    background: $surface;
+    color: $primary;
+    text-align: center;
+    padding: 1;
+    border-bottom: solid $primary;
+}
+
+#header .title {
+    text-style: bold;
+}
+
+/* Footer / status bar */
+#footer {
+    dock: bottom;
+    height: 1;
+    background: $surface;
+    color: $text-dim;
+    padding: 0 1;
+}
+
+/* Main container */
+#main-container {
+    layout: horizontal;
+}
+
+/* Sidebar */
+#sidebar {
+    width: 30;
+    background: $surface;
+    border-right: solid $surface-light;
+    padding: 1;
+}
+
+/* Content area */
+#content {
+    width: 1fr;
+    padding: 1 2;
+}
+
+/* Menu items */
+.menu-item {
+    padding: 1 2;
+    margin: 0 0 1 0;
+    background: $surface;
+    border: solid $surface-light;
+}
+
+.menu-item:hover {
+    background: $surface-light;
+    border: solid $secondary;
+}
+
+.menu-item:focus {
+    background: $surface-light;
+    border: solid $primary;
+    text-style: bold;
+}
+
+.menu-item.selected {
+    background: rgba(0, 255, 136, 0.1);
+    border: solid $primary;
+    color: $primary;
+}
+
+/* Attack cards */
+.attack-card {
+    padding: 1 2;
+    margin: 1 0;
+    background: $surface;
+    border: solid $surface-light;
+    height: auto;
+}
+
+.attack-card:hover {
+    border: solid $secondary;
+}
+
+.attack-card:focus {
+    border: solid $primary;
+    background: rgba(0, 255, 136, 0.05);
+}
+
+.attack-card .title {
+    text-style: bold;
+    color: $primary;
+}
+
+.attack-card .description {
+    color: $text-dim;
+    margin-top: 1;
+}
+
+.attack-card .risk-high {
+    color: $accent;
+}
+
+.attack-card .risk-medium {
+    color: $warning;
+}
+
+.attack-card .risk-low {
+    color: $primary;
+}
+
+/* Input fields */
+Input {
+    background: $surface-light;
+    border: solid $surface-light;
+    padding: 0 1;
+}
+
+Input:focus {
+    border: solid $primary;
+}
+
+/* Buttons */
+Button {
+    background: $surface;
+    border: solid $primary;
+    color: $primary;
+    padding: 0 2;
+    margin: 1 1;
+}
+
+Button:hover {
+    background: rgba(0, 255, 136, 0.1);
+}
+
+Button:focus {
+    background: rgba(0, 255, 136, 0.2);
+    text-style: bold;
+}
+
+Button.-primary {
+    background: $primary;
+    color: $background;
+    border: solid $primary;
+}
+
+Button.-primary:hover {
+    background: #00cc6e;
+}
+
+Button.-danger {
+    background: $accent;
+    color: $background;
+    border: solid $accent;
+}
+
+Button.-danger:hover {
+    background: #cc5555;
+}
+
+/* Data tables */
+DataTable {
+    background: $surface;
+    border: solid $surface-light;
+}
+
+DataTable > .datatable--header {
+    background: $surface-light;
+    color: $primary;
+    text-style: bold;
+}
+
+DataTable > .datatable--cursor {
+    background: rgba(0, 255, 136, 0.2);
+}
+
+/* Log panel */
+#log-panel {
+    background: $surface;
+    border: solid $surface-light;
+    padding: 1;
+    height: 100%;
+}
+
+#log-panel RichLog {
+    background: $surface;
+    scrollbar-background: $surface;
+    scrollbar-color: $surface-light;
+}
+
+/* Stats panel */
+.stats-panel {
+    background: $surface;
+    border: solid $surface-light;
+    padding: 1;
+    margin: 1 0;
+}
+
+.stats-panel .stat-label {
+    color: $text-dim;
+}
+
+.stats-panel .stat-value {
+    color: $primary;
+    text-style: bold;
+}
+
+/* Interface selector */
+#interface-selector {
+    padding: 1;
+    background: $surface;
+    border: solid $surface-light;
+    margin: 1 0;
+}
+
+Select {
+    background: $surface-light;
+    border: solid $surface-light;
+}
+
+Select:focus {
+    border: solid $primary;
+}
+
+/* Progress indicators */
+ProgressBar {
+    padding: 0;
+}
+
+ProgressBar > .bar--bar {
+    color: $primary;
+}
+
+/* Panels */
+.panel {
+    background: $surface;
+    border: solid $surface-light;
+    padding: 1;
+    margin: 1;
+}
+
+.panel-title {
+    text-style: bold;
+    color: $secondary;
+    margin-bottom: 1;
+}
+
+/* Horizontal rule */
+Rule {
+    color: $surface-light;
+    margin: 1 0;
+}
+
+/* Warning/info boxes */
+.warning-box {
+    background: rgba(255, 107, 107, 0.1);
+    border: solid $accent;
+    padding: 1;
+    margin: 1 0;
+    color: $accent;
+}
+
+.info-box {
+    background: rgba(0, 212, 255, 0.1);
+    border: solid $secondary;
+    padding: 1;
+    margin: 1 0;
+    color: $secondary;
+}
+
+/* Target list */
+.target-list {
+    background: $surface;
+    border: solid $surface-light;
+    padding: 1;
+    height: 100%;
+}
+
+.target-item {
+    padding: 0 1;
+    margin: 0 0 1 0;
+}
+
+.target-item:hover {
+    background: $surface-light;
+}
+
+.target-item.selected {
+    background: rgba(0, 255, 136, 0.1);
+    color: $primary;
+}
+
+/* Scanning indicator */
+.scanning {
+    color: $secondary;
+    text-style: bold;
+}
+
+/* Modal dialogs */
+ModalScreen {
+    align: center middle;
+}
+
+#dialog {
+    background: $surface;
+    border: solid $primary;
+    padding: 1 2;
+    width: 60;
+    height: auto;
+}
+
+#dialog .dialog-title {
+    text-style: bold;
+    color: $primary;
+    margin-bottom: 1;
+}
+
+/* Keyboard hints */
+.hint {
+    color: $text-dim;
+    text-style: italic;
+}
+
+.keybind {
+    color: $secondary;
+    text-style: bold;
+}

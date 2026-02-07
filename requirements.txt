@@ -1,1 +1,5 @@
-scapy==2.7.0
+scapy>=2.5.0
+textual>=0.47.0
+rich>=13.7.0
+click>=8.1.0
+netifaces>=0.11.0
